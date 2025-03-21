@@ -94,7 +94,7 @@ gem 'dotenv-rails'
 #no prebuilt compenents instead they are built with utility classes
 #Great for building custom designs with better performance.
 
- gem 'bootstrap', '~> 5.1.3'
+ gem 'bootstrap', '~> 5.3.3'
  gem 'sassc-rails'
 #prestyled UI components (e.g. buttons, modals, alerts, forms).
 #Great for quick development with pre-built components.
