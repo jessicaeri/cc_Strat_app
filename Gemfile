@@ -89,7 +89,7 @@ gem 'httparty'
 gem 'dotenv-rails'
 # manages secret info that you dont want shown in git (API keys)
 
-  gem "tailwindcss-rails", "~> 2.0"
+  gem "tailwindcss-rails", "~> 4.2"
 #CSS framework allows us to make styling edits to the application without writing in plain css.
 #no prebuilt compenents instead they are built with utility classes
 #Great for building custom designs with better performance.
